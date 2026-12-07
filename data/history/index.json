@@ -1,5 +1,11 @@
 [
   {
+    "week_info": "Week of December 7-13",
+    "filename": "week_of_december_7_13.json",
+    "path": "data/history/week_of_december_7_13.json",
+    "last_updated": "Current Weekly Rotation"
+  },
+  {
     "week_info": "Week of November 30 - December 6",
     "filename": "week_of_november_30_december_6.json",
     "path": "data/history/week_of_november_30_december_6.json",
