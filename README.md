@@ -17,6 +17,6 @@
 
 ## 🛠️ Tech Stack & Architecture
 
-- **Frontend**: React 18, HTML5, and clean modern minimalist CSS (responsive grid layouts, monochromatic typography, and smooth transitions).
+- **Frontend**: React 18, HTML5, and CSS.
 - **Hosting & Deployment**: [Vercel](https://vercel.com) ([https://oumenu.vercel.app](https://oumenu.vercel.app)).
 - **Scraper & Data Pipeline**: Python script (`scrape_menus.py`) with `BeautifulSoup` to parse official University of Oklahoma dining pages into structured `data/menu_data.json`.
