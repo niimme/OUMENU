@@ -308,20 +308,19 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  text-decoration: none;
-  transition: all 120ms ease;
 }
 
-.drawer-info-card:hover {
-  background-color: var(--ou-crimson-tint);
-  border-color: var(--ou-crimson);
-}
-
-.drawer-info-card-header {
+.drawer-info-card-title-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  text-decoration: none;
+}
+
+.drawer-info-card-title-link:hover strong,
+.drawer-info-card-title-link:hover .drawer-info-card-arrow {
+  color: var(--ou-crimson);
 }
 
 .drawer-info-card-arrow {
@@ -330,8 +329,32 @@ body {
   transition: color 120ms ease;
 }
 
-.drawer-info-card:hover .drawer-info-card-arrow {
+.drawer-card-links {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.drawer-meal-link {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm, 6px);
+  padding: 5px 8px;
+  text-decoration: none;
+  transition: all 120ms ease;
+}
+
+.drawer-meal-link:hover {
   color: var(--ou-crimson);
+  border-color: var(--ou-crimson);
+  background-color: var(--ou-crimson-tint);
 }
 
 .drawer-info-card strong {

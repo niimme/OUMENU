@@ -396,45 +396,99 @@ function App() {
             <div className="drawer-body">
               <div className="drawer-section">
                 <div className="drawer-section-title">Dining Hall Locations</div>
-                <a
-                  href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#residential"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="drawer-info-card"
-                >
-                  <div className="drawer-info-card-header">
+                <div className="drawer-info-card">
+                  <a
+                    href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#residential"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="drawer-info-card-title-link"
+                  >
                     <strong>Residential Colleges</strong>
                     <span className="drawer-info-card-arrow" aria-hidden="true">↗</span>
-                  </div>
+                  </a>
                   <p>Headington &amp; Dunham Colleges</p>
                   <span className="drawer-hours-badge">Lunch: 11am–2pm • Dinner: 4:30pm–8pm (7pm wknd)</span>
-                </a>
-                <a
-                  href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#couch-restaurants"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="drawer-info-card"
-                >
-                  <div className="drawer-info-card-header">
+                  <div className="drawer-card-links">
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/residential-colleges-lunch-menu"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Lunch ↗
+                    </a>
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/residential-colleges-dinner-menu"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Dinner ↗
+                    </a>
+                  </div>
+                </div>
+                <div className="drawer-info-card">
+                  <a
+                    href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#couch-restaurants"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="drawer-info-card-title-link"
+                  >
                     <strong>Couch Restaurants</strong>
                     <span className="drawer-info-card-arrow" aria-hidden="true">↗</span>
-                  </div>
+                  </a>
                   <p>Couch Center (Tower Cafeteria)</p>
                   <span className="drawer-hours-badge">Breakfast • Lunch: 11am–2:30pm • Dinner: 4:30pm–8pm (7pm wknd)</span>
-                </a>
-                <a
-                  href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#wagner"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="drawer-info-card"
-                >
-                  <div className="drawer-info-card-header">
+                  <div className="drawer-card-links">
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/couch-restaurants-lunch"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Lunch ↗
+                    </a>
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/couch-restaurants-dinner"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Dinner ↗
+                    </a>
+                  </div>
+                </div>
+                <div className="drawer-info-card">
+                  <a
+                    href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#wagner"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="drawer-info-card-title-link"
+                  >
                     <strong>Wagner Dining Hall</strong>
                     <span className="drawer-info-card-arrow" aria-hidden="true">↗</span>
-                  </div>
+                  </a>
                   <p>Headington Hall</p>
                   <span className="drawer-hours-badge">Breakfast: 7am–10:30am • Lunch: 11am–1:30pm • Dinner: 4:30pm–8pm</span>
-                </a>
+                  <div className="drawer-card-links">
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/wagner-dining-hall-lunch"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Lunch ↗
+                    </a>
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/wagner-dining-hall-dinner"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Dinner ↗
+                    </a>
+                  </div>
+                </div>
               </div>
 
               <div className="drawer-section">
