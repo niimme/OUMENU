@@ -1,5 +1,5 @@
 {
-  "week_info": "Week of December 7-13",
+  "week_info": "Week of December 14-20",
   "last_updated": "Current Weekly Rotation",
   "locations_meta": {
     "residential_colleges": {
@@ -354,25 +354,29 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Hawaiian Flank Steak w/ Apple Pineapple Pico",
+                  "name": "Grilled Chicken Marsala",
                   "tags": [
-                    "meat"
+                    "poultry"
                   ]
                 },
                 {
-                  "name": "Cilantro Lime Rice",
+                  "name": "Rice Pilaf",
                   "tags": []
                 },
                 {
-                  "name": "Caribbean Blend",
+                  "name": "Capri Blend",
                   "tags": []
                 },
                 {
-                  "name": "Garlic Sesame Noodles",
+                  "name": "Chickpea Tikka Masala",
                   "tags": []
                 },
                 {
-                  "name": "Vegetable Lasagna",
+                  "name": "Basmati Rice",
+                  "tags": []
+                },
+                {
+                  "name": "Cheesy Lasagna Rollups",
                   "tags": [
                     "vegetarian"
                   ]
@@ -430,26 +434,28 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chicken Fried Chicken",
+                  "name": "Chicken Kiev w/ Red Pepper Coulis",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Beef Flank Steak w/ Poblano Sauce",
+                  "name": "Beef Stroganoff",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "BBQ Pork Chops",
+                  "name": "Fiesta Pork Loin",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Lemon Pepper Trout",
-                  "tags": []
+                  "name": "Potato Encrusted Cod",
+                  "tags": [
+                    "seafood"
+                  ]
                 }
               ]
             },
@@ -578,39 +584,41 @@
               "badge": "Daily Entrees",
               "items": [
                 {
-                  "name": "Jalapeno Chicken Tenders",
+                  "name": "Georgia Peach Chicken",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Roasted Chipotle Ranch Chicken",
+                  "name": "Mesquite Pork Chops w/ BBQ Glaze",
                   "tags": [
-                    "poultry"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Grilled Corn on the cob",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Sauteed Peppers and Onions",
-                  "tags": []
-                },
-                {
-                  "name": "Cilantro Lime Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Whole Baked Sweet Potatoes",
+                  "name": "Lawry's Smashed Potatoes",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Vegan Chiles Relleno",
+                  "name": "Rice Pilaf",
+                  "tags": []
+                },
+                {
+                  "name": "Steamed Honey Butter Carrots",
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Roasted Garlic Broccoli",
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Vegan Seitan BBQ Ribs",
                   "tags": [
                     "vegan"
                   ]
@@ -654,34 +662,30 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Lemon Pepper Crusted Tilapia",
+                  "name": "Sesame Garlic Pork Chops",
                   "tags": [
-                    "seafood"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Rice Pilaf",
+                  "name": "Steamed Rice",
                   "tags": []
                 },
                 {
-                  "name": "Roasted Zucchini, Squash, & Red Bell Peppers",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Chickpea Tikka Masala",
-                  "tags": []
-                },
-                {
-                  "name": "Basmati Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Vegetable Penne Alfredo",
+                  "name": "Stir Fried Vegetables",
                   "tags": [
                     "vegetarian"
                   ]
+                },
+                {
+                  "name": "Vegan Shepherd's Pie",
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Baked Penne w/ \"Meat\" Sauce",
+                  "tags": []
                 }
               ]
             },
@@ -736,26 +740,28 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chicken Fried Chicken",
+                  "name": "Chicken Kiev w/ Red Pepper Coulis",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Beef Flank Steak w/ Poblano Sauce",
+                  "name": "Beef Stroganoff",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "BBQ Pork Chops",
+                  "name": "Fiesta Pork Loin",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Lemon Pepper Trout",
-                  "tags": []
+                  "name": "Potato Encrusted Cod",
+                  "tags": [
+                    "seafood"
+                  ]
                 }
               ]
             },
@@ -878,39 +884,42 @@
               "badge": "Daily Entrees",
               "items": [
                 {
-                  "name": "Honey Sriracha Chicken with Honey Sriracha Glaze",
+                  "name": "Chicken Fried Steak",
+                  "tags": [
+                    "poultry",
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Rotisserie Chicken",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Sweet Chili Miso Wings",
+                  "name": "Steamed Corn",
                   "tags": []
                 },
                 {
-                  "name": "Jasmine Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Chinese 5 spice Potatoes",
+                  "name": "Sauteed Green Beans with Bacon and Onions",
                   "tags": [
-                    "vegetarian"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Sauteed Greens",
-                  "tags": []
-                },
-                {
-                  "name": "Roasted Peppers and Squash",
+                  "name": "Mashed Potatoes/White Pepper Gravy",
                   "tags": [
-                    "vegetarian"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Vegan Sweet n Sour Tofu with Fried Rice",
+                  "name": "White Rice",
+                  "tags": []
+                },
+                {
+                  "name": "Vegan Chick'n Fried Steak",
                   "tags": [
-                    "vegan"
+                    "meat"
                   ]
                 }
               ]
@@ -1240,7 +1249,7 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Texarkana BBQ Pork Chops",
+                  "name": "BBQ Bacon Cheddar Chopped Steak",
                   "tags": [
                     "meat"
                   ]
@@ -1252,7 +1261,7 @@
                   ]
                 },
                 {
-                  "name": "California Normandy Blend",
+                  "name": "Seasoned Green Beans",
                   "tags": []
                 },
                 {
@@ -1260,7 +1269,7 @@
                   "tags": []
                 },
                 {
-                  "name": "Stuffed Shells",
+                  "name": "Corn & Black Bean Stuffed Bell Peppers",
                   "tags": []
                 }
               ]
@@ -1270,7 +1279,7 @@
               "badge": "Specialty Bar",
               "items": [
                 {
-                  "name": "Hot Dog Bar",
+                  "name": "Breakfast Bar",
                   "tags": []
                 }
               ]
@@ -1316,23 +1325,25 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Baked Yogurt Chicken",
+                  "name": "Chicken, Broccoli, Rice Casserole",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Pot Roast",
-                  "tags": []
-                },
-                {
-                  "name": "Spicy Pork Tips",
+                  "name": "Balsamic Short Ribs",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Campfire Cod",
+                  "name": "Dijon Pork Chops",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Pecan Crusted Tilapia",
                   "tags": [
                     "seafood"
                   ]
@@ -1464,41 +1475,42 @@
               "badge": "Daily Entrees",
               "items": [
                 {
-                  "name": "Blackened Catfish",
+                  "name": "Chicken Fried Steak",
                   "tags": [
-                    "seafood"
+                    "poultry",
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Grilled Santa Maria Chicken",
+                  "name": "Rotisserie Chicken",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Wild Rice Pilaf",
+                  "name": "Steamed Corn",
                   "tags": []
                 },
                 {
-                  "name": "Baked Russet Potatoes",
+                  "name": "Sauteed Green Beans with Bacon and Onions",
                   "tags": [
-                    "vegetarian"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Roasted Broccolini",
+                  "name": "Mashed Potatoes/White Pepper Gravy",
                   "tags": [
-                    "vegetarian"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Steamed Green Beans",
+                  "name": "White Rice",
                   "tags": []
                 },
                 {
-                  "name": "Vegan Blackened Tofu with Cajun Rice",
+                  "name": "Vegan Chick'n Fried Steak",
                   "tags": [
-                    "vegan"
+                    "meat"
                   ]
                 }
               ]
@@ -1540,9 +1552,9 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Grilled Firecracker Chicken",
+                  "name": "Tortilla Crusted Tilapia",
                   "tags": [
-                    "poultry"
+                    "seafood"
                   ]
                 },
                 {
@@ -1550,17 +1562,19 @@
                   "tags": []
                 },
                 {
-                  "name": "Prince Edward Blend",
+                  "name": "California Normandy Blend",
                   "tags": []
                 },
                 {
-                  "name": "5-Spice Fried Rice w/ Edamame",
-                  "tags": []
-                },
-                {
-                  "name": "Beer Cheddar Mac & Cheese",
+                  "name": "Vegan Chicken Nuggets",
                   "tags": [
-                    "vegetarian"
+                    "poultry"
+                  ]
+                },
+                {
+                  "name": "Vegan Mashed Potatoes",
+                  "tags": [
+                    "vegan"
                   ]
                 }
               ]
@@ -1570,7 +1584,7 @@
               "badge": "Specialty Bar",
               "items": [
                 {
-                  "name": "Hot Dog Bar",
+                  "name": "Breakfast Bar",
                   "tags": []
                 }
               ]
@@ -1616,23 +1630,25 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Baked Yogurt Chicken",
+                  "name": "Chicken, Broccoli, Rice Casserole",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Pot Roast",
-                  "tags": []
-                },
-                {
-                  "name": "Spicy Pork Tips",
+                  "name": "Balsamic Short Ribs",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Campfire Cod",
+                  "name": "Dijon Pork Chops",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Pecan Crusted Tilapia",
                   "tags": [
                     "seafood"
                   ]
@@ -1758,44 +1774,41 @@
               "badge": "Daily Entrees",
               "items": [
                 {
-                  "name": "BBQ Pulled Pork",
+                  "name": "Ranch Chicken",
                   "tags": [
-                    "meat"
+                    "poultry"
                   ]
                 },
                 {
-                  "name": "Chicken fried Steaks",
+                  "name": "Chicken Cordon Blue",
                   "tags": [
-                    "poultry",
-                    "meat"
+                    "poultry"
                   ]
                 },
                 {
-                  "name": "Cornbread with Honey Butter",
-                  "tags": []
-                },
-                {
-                  "name": "Mashed Potatoes/White Gravy",
+                  "name": "Au Gratin Potatoes",
                   "tags": [
-                    "meat"
+                    "vegetarian"
                   ]
                 },
                 {
-                  "name": "Baked Beans",
+                  "name": "Brown Rice",
                   "tags": []
                 },
                 {
-                  "name": "Air Fried Balsamic Brussels",
-                  "tags": []
-                },
-                {
-                  "name": "Buttered Corn",
-                  "tags": []
-                },
-                {
-                  "name": "Vegan Pulled \"Pork\"",
+                  "name": "Citrus Grill Broccoli and Cauliflower",
                   "tags": [
-                    "meat"
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Air Fried Buffalo Brussels",
+                  "tags": []
+                },
+                {
+                  "name": "Vegan Impossible Tenders",
+                  "tags": [
+                    "vegan"
                   ]
                 }
               ]
@@ -2124,29 +2137,39 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chili Lime Salmon",
+                  "name": "Grilled Pork Chops",
                   "tags": [
-                    "seafood"
+                    "meat"
                   ]
                 },
                 {
-                  "name": "Fire Roasted Corn & Peppers",
-                  "tags": []
-                },
-                {
-                  "name": "Steamed Broccoli",
+                  "name": "Yukon Gold Mashed Potatoes",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Vegan Shepherd's Pie",
+                  "name": "Pork Gravy",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Prince Edward Blend",
+                  "tags": []
+                },
+                {
+                  "name": "Cashew & Tofu Stir-Fry",
                   "tags": [
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Cheese Enchiladas",
+                  "name": "Steamed Rice",
+                  "tags": []
+                },
+                {
+                  "name": "Breaded Eggplant w/ Diced Tomatoes, Cucumber, & Feta Cheese",
                   "tags": [
                     "vegetarian"
                   ]
@@ -2206,25 +2229,25 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chicken Bayou",
+                  "name": "Mesquite Chicken Breast",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Beef Dirty Rice",
+                  "name": "Texarkana Flank Steak",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Cajun Fried Pork Cutlet",
+                  "name": "Chipotle Smoked Pork Tenderloin Medallions",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Cajun Baked Salmon",
+                  "name": "Fresh Baked Salmon",
                   "tags": [
                     "seafood"
                   ]
@@ -2356,15 +2379,21 @@
               "badge": "Daily Entrees",
               "items": [
                 {
-                  "name": "Lasagna",
+                  "name": "Ranch Chicken",
                   "tags": [
-                    "vegetarian"
+                    "poultry"
                   ]
                 },
                 {
-                  "name": "Tortellini with Sausage",
+                  "name": "Chicken Cordon Blue",
                   "tags": [
-                    "meat"
+                    "poultry"
+                  ]
+                },
+                {
+                  "name": "Au Gratin Potatoes",
+                  "tags": [
+                    "vegetarian"
                   ]
                 },
                 {
@@ -2372,23 +2401,19 @@
                   "tags": []
                 },
                 {
-                  "name": "Garlic Bread",
-                  "tags": []
-                },
-                {
-                  "name": "White Wine Braised Mushrooms and Onions",
+                  "name": "Citrus Grill Broccoli and Cauliflower",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Roasted Ratitouille",
+                  "name": "Air Fried Buffalo Brussels",
                   "tags": []
                 },
                 {
-                  "name": "Vegan Eggplant Parm",
+                  "name": "Vegan Impossible Tenders",
                   "tags": [
-                    "vegetarian"
+                    "vegan"
                   ]
                 }
               ]
@@ -2430,70 +2455,30 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Holiday Meal",
-                  "tags": []
-                },
-                {
-                  "name": "Roasted Prime Rib",
-                  "tags": []
-                },
-                {
-                  "name": "Pistachio Crusted Salmon",
+                  "name": "Garlic & Herb Grilled Chicken w/ Lemon Dill Cream Sauce",
                   "tags": [
-                    "seafood"
+                    "poultry"
                   ]
                 },
                 {
-                  "name": "Roasted Pork Loin",
-                  "tags": [
-                    "meat"
-                  ]
-                },
-                {
-                  "name": "Pan Seared Duck Breast",
+                  "name": "Rice Pilaf",
                   "tags": []
                 },
                 {
-                  "name": "Roasted Red and Gold Potatoes",
+                  "name": "Italian Blend",
+                  "tags": []
+                },
+                {
+                  "name": "Vegan Mac & Cheese",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Autumn Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Balsamic Glazed Brussel Sprouts",
-                  "tags": []
-                },
-                {
-                  "name": "Roasted Asparagus",
-                  "tags": []
-                },
-                {
-                  "name": "Portobello Wellington",
-                  "tags": []
-                },
-                {
-                  "name": "Vegetable Au Gratin",
+                  "name": "Sesame Garlic Breaded Cauliflower",
                   "tags": [
                     "vegetarian"
                   ]
-                },
-                {
-                  "name": "Shrimp Cocktail",
-                  "tags": [
-                    "seafood"
-                  ]
-                },
-                {
-                  "name": "Assorted Bread",
-                  "tags": []
-                },
-                {
-                  "name": "Assorted Desserts",
-                  "tags": []
                 }
               ]
             },
@@ -2550,74 +2535,28 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Holiday Meal",
-                  "tags": []
-                },
-                {
-                  "name": "Smoked Prime Rib",
-                  "tags": []
-                },
-                {
-                  "name": "Horseradish Sauce",
-                  "tags": []
-                },
-                {
-                  "name": "Roasted Red Pepper Chicken",
+                  "name": "Mesquite Chicken Breast",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Oven Roasted Greek Salmon",
+                  "name": "Texarkana Flank Steak",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Chipotle Smoked Pork Tenderloin Medallions",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Fresh Baked Salmon",
                   "tags": [
                     "seafood"
                   ]
-                },
-                {
-                  "name": "Chilled Shrimp",
-                  "tags": [
-                    "seafood"
-                  ]
-                },
-                {
-                  "name": "Garlic Rosemary Mashed Potatoes",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Broccoli, Cheese & Rice Casserole",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Roasted Asparagus",
-                  "tags": []
-                },
-                {
-                  "name": "Tri-Color Fingerling Carrots",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Quinoa Medley",
-                  "tags": []
-                },
-                {
-                  "name": "Halal Chicken",
-                  "tags": [
-                    "poultry"
-                  ]
-                },
-                {
-                  "name": "Basmati Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Assorted Breads & Rolls",
-                  "tags": []
                 }
               ]
             },
@@ -2740,88 +2679,60 @@
               "badge": "Daily Entrees",
               "items": [
                 {
-                  "name": "Holiday Meal",
-                  "tags": []
-                },
-                {
-                  "name": "Smoke Prime Rib",
-                  "tags": []
-                },
-                {
-                  "name": "Honey Balsamic Pork Belly",
-                  "tags": [
-                    "meat"
-                  ]
-                },
-                {
-                  "name": "Prosciutto Wrapped Airline Chicken Breast",
+                  "name": "Grilled AP Chicken",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Lemon Rosemary Salmon",
+                  "name": "Lemon Pepper Tilapia",
                   "tags": [
                     "seafood"
                   ]
                 },
                 {
-                  "name": "Dutchess Potatoes",
+                  "name": "White Rice",
+                  "tags": []
+                },
+                {
+                  "name": "Roasted Potato Hash",
+                  "tags": []
+                },
+                {
+                  "name": "Roasted Zucchini and Yellow Squash",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Lobster Mac n Cheese",
+                  "name": "Roasted Garlic and Herb Broccolini",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Sauteed Chard",
-                  "tags": []
-                },
-                {
-                  "name": "Roasted Winter Squash Medley",
+                  "name": "Roasted Lemon Pepper Tofu",
                   "tags": [
-                    "vegetarian"
+                    "vegan"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Made To Order",
+              "badge": "Custom Kitchen",
+              "items": [
+                {
+                  "name": "Made To Order: Pizza/Pasta/Curry/Stir-Fry/Breakfast",
+                  "tags": [
+                    "custom"
                   ]
                 },
                 {
-                  "name": "Vegan Seared Tofu \"Salmon\"",
+                  "name": "Make Your Own: Salad/Deli",
                   "tags": [
-                    "seafood"
+                    "custom"
                   ]
-                },
-                {
-                  "name": "Salad Bar",
-                  "tags": []
-                },
-                {
-                  "name": "Shrimp Cocktail",
-                  "tags": [
-                    "seafood"
-                  ]
-                },
-                {
-                  "name": "Assorted Desserts",
-                  "tags": []
-                },
-                {
-                  "name": "Pizookie Station",
-                  "tags": []
-                },
-                {
-                  "name": "Bananas Foster Station",
-                  "tags": []
-                },
-                {
-                  "name": "Assorted Artisan Breads",
-                  "tags": []
-                },
-                {
-                  "name": "Charcuterie Board",
-                  "tags": []
                 }
               ]
             }
@@ -3131,13 +3042,13 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Vietnamese Chicken Curry w/ Sweet Potatoes",
+                  "name": "Firecracker Salmon",
                   "tags": [
-                    "poultry"
+                    "seafood"
                   ]
                 },
                 {
-                  "name": "Coconut Rice",
+                  "name": "Creamy Garlic Rice",
                   "tags": []
                 },
                 {
@@ -3147,13 +3058,13 @@
                   ]
                 },
                 {
-                  "name": "Vegan Coconut Cashew Curry",
+                  "name": "Vegan Pad Thai",
                   "tags": [
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Eggplant Parmesan",
+                  "name": "White Cheddar Mac & Cheese",
                   "tags": [
                     "vegetarian"
                   ]
@@ -3165,7 +3076,7 @@
               "badge": "Specialty Bar",
               "items": [
                 {
-                  "name": "BBQ Bar",
+                  "name": "Italian Bar",
                   "tags": []
                 }
               ]
@@ -3211,25 +3122,23 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Orange Glazed Chicken Breast",
+                  "name": "Buffalo Chicken Thighs",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Curry Lime Beef",
+                  "name": "Chili Mac",
+                  "tags": []
+                },
+                {
+                  "name": "Pork Fritters",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "teriyaki Glazed Pork Loin",
-                  "tags": [
-                    "meat"
-                  ]
-                },
-                {
-                  "name": "Coconut Shrimp",
+                  "name": "Baked Lemon Pepper Catfish",
                   "tags": [
                     "seafood"
                   ]
@@ -3357,48 +3266,6 @@
           "note": "",
           "stations": [
             {
-              "title": "Hot Line Entrées & Sides",
-              "badge": "Daily Entrees",
-              "items": [
-                {
-                  "name": "Sweet Chili Shrimp",
-                  "tags": [
-                    "seafood"
-                  ]
-                },
-                {
-                  "name": "General Tso Chicken",
-                  "tags": [
-                    "poultry"
-                  ]
-                },
-                {
-                  "name": "Eggrolls",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Jasmine Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Pot Stickers",
-                  "tags": []
-                },
-                {
-                  "name": "Stir Fry Veg",
-                  "tags": []
-                },
-                {
-                  "name": "Vegan Quinoa Fried Rice",
-                  "tags": [
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
               "title": "Made To Order",
               "badge": "Custom Kitchen",
               "items": [
@@ -3435,27 +3302,35 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Orange Ginger Tenderloin",
-                  "tags": []
+                  "name": "Teriyaki Flank Steak",
+                  "tags": [
+                    "meat"
+                  ]
                 },
                 {
                   "name": "Steamed Rice",
                   "tags": []
                 },
                 {
-                  "name": "Stir Fried Vegetables",
+                  "name": "Steamed Broccoli",
                   "tags": [
                     "vegetarian"
                   ]
                 },
                 {
-                  "name": "Vegan Corn & Green Chili Flautas",
+                  "name": "BBQ Tofu",
                   "tags": [
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Cheesy Lasagna Rollups",
+                  "name": "Corn On The Cob",
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Cheese Enchiladas",
                   "tags": [
                     "vegetarian"
                   ]
@@ -3467,7 +3342,7 @@
               "badge": "Specialty Bar",
               "items": [
                 {
-                  "name": "BBQ Bar",
+                  "name": "Italian Bar",
                   "tags": []
                 }
               ]
@@ -3513,25 +3388,23 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Orange Glazed Chicken Breast",
+                  "name": "Buffalo Chicken Thighs",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Curry Lime Beef",
+                  "name": "Chili Mac",
+                  "tags": []
+                },
+                {
+                  "name": "Pork Fritters",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "teriyaki Glazed Pork Loin",
-                  "tags": [
-                    "meat"
-                  ]
-                },
-                {
-                  "name": "Coconut Shrimp",
+                  "name": "Baked Lemon Pepper Catfish",
                   "tags": [
                     "seafood"
                   ]
@@ -3622,50 +3495,6 @@
           "available": true,
           "note": "",
           "stations": [
-            {
-              "title": "Hot Line Entrées & Sides",
-              "badge": "Daily Entrees",
-              "items": [
-                {
-                  "name": "Chicken Kiev",
-                  "tags": [
-                    "poultry"
-                  ]
-                },
-                {
-                  "name": "Lemon Pepper Tilapia",
-                  "tags": [
-                    "seafood"
-                  ]
-                },
-                {
-                  "name": "Baby Bakers",
-                  "tags": []
-                },
-                {
-                  "name": "Brown Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Steamed Carrots",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Roasted Broccoli and Bells",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Vegan Stuffed Mushrooms",
-                  "tags": [
-                    "vegan"
-                  ]
-                }
-              ]
-            },
             {
               "title": "Made To Order",
               "badge": "Custom Kitchen",
@@ -3990,10 +3819,9 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chicken Fried Steak",
+                  "name": "Chicken Fried Chicken",
                   "tags": [
-                    "poultry",
-                    "meat"
+                    "poultry"
                   ]
                 },
                 {
@@ -4009,21 +3837,17 @@
                   ]
                 },
                 {
-                  "name": "Seasoned Green Beans",
+                  "name": "California Normandy Blend",
                   "tags": []
                 },
                 {
-                  "name": "Quinoa Tofu Stir Fry w/ Peanut Sauce",
+                  "name": "Vegan Corn & Green Chili Flautas",
                   "tags": [
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Steamed Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Roasted Portabellas w/ Feta & Olives",
+                  "name": "White Bean & Sweet Potato Chili",
                   "tags": []
                 }
               ]
@@ -4081,25 +3905,25 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chicken Pot Pie",
+                  "name": "Thyme Roasted Chicken Breast",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Jalapeno Bacon Meatloaf",
+                  "name": "Italian Meatloaf",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Bacon Wrapped Pork Kabobs w/Adobo Sauce",
+                  "name": "Tuscan Pork",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Beer Battered Cod",
+                  "name": "Baked Cod w/ Gazpacho Relish",
                   "tags": [
                     "seafood"
                   ]
@@ -4203,52 +4027,6 @@
           "note": "",
           "stations": [
             {
-              "title": "Hot Line Entrées & Sides",
-              "badge": "Daily Entrees",
-              "items": [
-                {
-                  "name": "Seared Honey Chipotle Chicken",
-                  "tags": [
-                    "poultry"
-                  ]
-                },
-                {
-                  "name": "Grilled Mesquite Chicken",
-                  "tags": [
-                    "poultry"
-                  ]
-                },
-                {
-                  "name": "Jalapeno Gouda Mashed Potatoes",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Roasted Cauliflower and Bell Peppers",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Roasted Butternut Squash",
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "White Rice",
-                  "tags": []
-                },
-                {
-                  "name": "Vegan SW Stuffed Peppers",
-                  "tags": [
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
               "title": "Made To Order",
               "badge": "Custom Kitchen",
               "items": [
@@ -4285,23 +4063,29 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Breaded Sole w/ lemon butter sauce",
+                  "name": "Pesto Pork Tenderloin",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Roasted Yukon Gold Potatoes",
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Capri Blend",
                   "tags": []
                 },
                 {
-                  "name": "Rice Pilaf",
-                  "tags": []
+                  "name": "Seasoned Cauliflower Fajitas",
+                  "tags": [
+                    "vegetarian"
+                  ]
                 },
                 {
-                  "name": "Prince Edward Blend",
-                  "tags": []
-                },
-                {
-                  "name": "White Bean & Sweet Potato Chili",
-                  "tags": []
-                },
-                {
-                  "name": "Cauliflower Au Gratin",
+                  "name": "Vegetable Fried Rice",
                   "tags": [
                     "vegetarian"
                   ]
@@ -4361,25 +4145,25 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Chicken Pot Pie",
+                  "name": "Thyme Roasted Chicken Breast",
                   "tags": [
                     "poultry"
                   ]
                 },
                 {
-                  "name": "Jalapeno Bacon Meatloaf",
+                  "name": "Italian Meatloaf",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Bacon Wrapped Pork Kabobs w/Adobo Sauce",
+                  "name": "Tuscan Pork",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Beer Battered Cod",
+                  "name": "Baked Cod w/ Gazpacho Relish",
                   "tags": [
                     "seafood"
                   ]
@@ -4515,21 +4299,23 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Pesto Pork Tenderloin",
+                  "name": "Stuffed Bell Peppers w/ Beef & Rice",
                   "tags": [
                     "meat"
                   ]
                 },
                 {
-                  "name": "Garlic Rice",
+                  "name": "Roasted Red Potatoes",
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Seasoned Green Beans",
                   "tags": []
                 },
                 {
-                  "name": "Caribbean Blend",
-                  "tags": []
-                },
-                {
-                  "name": "Lemony Lentil Stew",
+                  "name": "Black Bean & Sweet Potato Enchiladas",
                   "tags": []
                 }
               ]
@@ -4654,28 +4440,24 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Sweet & Sour Chicken",
+                  "name": "Parmesan Crusted Tilapia",
                   "tags": [
-                    "poultry"
+                    "seafood"
                   ]
                 },
                 {
-                  "name": "Steamed Rice",
+                  "name": "Garlic Rice",
                   "tags": []
                 },
                 {
-                  "name": "Stir Fried Vegetables",
+                  "name": "Prince Edward Blend",
+                  "tags": []
+                },
+                {
+                  "name": "Vegan Pad Thai",
                   "tags": [
-                    "vegetarian"
+                    "vegan"
                   ]
-                },
-                {
-                  "name": "Chickpea Tikka Masala",
-                  "tags": []
-                },
-                {
-                  "name": "Basmati Rice",
-                  "tags": []
                 }
               ]
             },
@@ -4816,19 +4598,33 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Jerked Swai w/ Apple Pineapple Pico",
+                  "name": "Grilled Pork Chops",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "Buttery Mashed Potatoes",
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Pork Gravy",
+                  "tags": [
+                    "meat"
+                  ]
+                },
+                {
+                  "name": "California Normandy Blend",
                   "tags": []
                 },
                 {
-                  "name": "Coconut Rice",
+                  "name": "Chickpea Tikka Masala",
                   "tags": []
                 },
                 {
-                  "name": "California Normandy",
-                  "tags": []
-                },
-                {
-                  "name": "Corn & Black Bean Stuffed Bell Peppers",
+                  "name": "Basmati Rice",
                   "tags": []
                 }
               ]
@@ -4953,24 +4749,24 @@
               "badge": "Featured Entrees",
               "items": [
                 {
-                  "name": "Beef Lasagna",
+                  "name": "Orange Ginger Chicken",
                   "tags": [
-                    "meat"
+                    "poultry"
                   ]
                 },
                 {
-                  "name": "Garlic Breadsticks",
+                  "name": "Steamed Rice",
                   "tags": []
                 },
                 {
-                  "name": "Italian Blend",
-                  "tags": []
-                },
-                {
-                  "name": "Vegan Lasagna",
+                  "name": "Steamed Broccoli",
                   "tags": [
-                    "vegan"
+                    "vegetarian"
                   ]
+                },
+                {
+                  "name": "5-Spice Fried Rice w/ Edamame",
+                  "tags": []
                 }
               ]
             },

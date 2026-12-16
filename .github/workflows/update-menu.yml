@@ -2,8 +2,9 @@ name: Update Dining Menus
 
 on:
   schedule:
-    # Runs every Monday at 11:00 AM Central Time (16:00 UTC / Norman, OK)
-    - cron: '0 16 * * 1'
+    # Runs Mondays at 12:00 PM & 4:00 PM CST (18:00 & 22:00 UTC), plus Tuesday 11:00 AM CST (17:00 UTC) fallback
+    - cron: '0 18,22 * * 1'
+    - cron: '0 17 * * 2'
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab anytime
 
 permissions:
