@@ -270,31 +270,20 @@ function MealSection({ day, dateInfo, mealType, rowData }) {
 
 function App() {
   const [menuData, setMenuData] = useState(null);
-  const [liveWeekInfo, setLiveWeekInfo] = useState('');
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [historyList, setHistoryList] = useState([]);
-  const [selectedFile, setSelectedFile] = useState('data/menu_data.json');
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   const today = useMemo(() => getTodayName(), []);
   const [activeDay, setActiveDay] = useState(today);
   const [activeMeal, setActiveMeal] = useState(() => getCurrentMealByTime());
 
-  // Load history index
-  useEffect(() => {
-    fetch(`data/history/index.json?v=${Date.now()}`, { cache: 'no-cache' })
-      .then(res => res.ok ? res.json() : [])
-      .then(list => setHistoryList(Array.isArray(list) ? list : []))
-      .catch(() => setHistoryList([]));
-  }, []);
-
-  // Fetch chosen menu file (current or archived week)
+  // Fetch current menu file
   useEffect(() => {
     let isMounted = true;
     setLoading(true);
     setError(null);
-    fetch(`${selectedFile}?v=${Date.now()}`, { cache: 'no-cache' })
+    fetch(`data/menu_data.json?v=${Date.now()}`, { cache: 'no-cache' })
       .then(res => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -303,10 +292,6 @@ function App() {
         if (isMounted) {
           setMenuData(data);
           setLoading(false);
-          // If this is the current live menu, lock in liveWeekInfo
-          if (selectedFile === 'data/menu_data.json' && data.week_info) {
-            setLiveWeekInfo(data.week_info);
-          }
           if (data.days_order && !data.days_order.includes(today)) {
             setActiveDay('Monday');
           }
@@ -322,7 +307,7 @@ function App() {
     return () => {
       isMounted = false;
     };
-  }, [selectedFile, today]);
+  }, [today]);
 
 
   // Close drawer with Escape key
@@ -352,23 +337,6 @@ function App() {
     return [activeMeal];
   }, [activeMeal]);
 
-  // Determine current live week title
-  const currentWeekTitle = liveWeekInfo || (selectedFile === 'data/menu_data.json' ? menuData?.week_info : '') || 'Live Week';
-
-  // Filter historyList to ONLY show true past weeks (excluding the current live week)
-  const pastWeeks = useMemo(() => {
-    const normLive = (currentWeekTitle || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-    return historyList.filter((item) => {
-      if (!item) return false;
-      if (item.path === 'data/menu_data.json') return false;
-      const normItem = (item.week_info || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-      if (normLive && normItem === normLive) return false;
-      return true;
-    });
-  }, [historyList, currentWeekTitle]);
-
-  const isLive = selectedFile === 'data/menu_data.json';
-
   return (
     <div className="app-shell">
       {/* 1. Sleek Minimalist Top Navbar (inspired by soonersports.evenue.net) */}
@@ -387,12 +355,7 @@ function App() {
               <span className="hamburger-bar" />
             </button>
 
-            <div
-              className="brand-link"
-              onClick={() => setSelectedFile('data/menu_data.json')}
-              role="button"
-              tabIndex={0}
-            >
+            <div className="brand-link">
               <div className="navbar-ou-logo-wrap">
                 <OuLogo className="navbar-ou-logo" />
               </div>
@@ -431,38 +394,6 @@ function App() {
             </div>
 
             <div className="drawer-body">
-              {/* Select Menu Week Dropdown inside Drawer */}
-              <div className="drawer-section">
-                <div className="drawer-section-title">Select Menu Week</div>
-                <div className="drawer-week-selector-wrap">
-                  <select
-                    className="drawer-week-select"
-                    value={selectedFile}
-                    onChange={(e) => {
-                      setSelectedFile(e.target.value);
-                      setDrawerOpen(false);
-                    }}
-                    aria-label="Select menu week"
-                  >
-                    <option value="data/menu_data.json">
-                      Current: {currentWeekTitle}
-                    </option>
-                    {pastWeeks.map((item) => (
-                      <option key={item.filename} value={item.path}>
-                        Past: {item.week_info}
-                      </option>
-                    ))}
-                  </select>
-                  <span className="drawer-select-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div className="drawer-week-status">
-                  <span className={`status-pill ${isLive ? 'status-pill-live' : 'status-pill-archive'}`}>
-                    <span className="status-indicator-dot" />
-                    {isLive ? 'Viewing Live Menus' : 'Viewing Archived Week'}
-                  </span>
-                </div>
-              </div>
-
               <div className="drawer-section">
                 <div className="drawer-section-title">Dining Hall Locations</div>
                 <div className="drawer-info-card">
@@ -518,7 +449,7 @@ function App() {
             </p>
             <h1 className="hero-crimson-title">Campus Dining Menus</h1>
             <div className="hero-crimson-meta">
-              <span>{menuData?.week_info || currentWeekTitle}</span>
+              <span>{menuData?.week_info || 'Live Week'}</span>
               <span className="meta-sep">•</span>
               <span>Residential Colleges • Couch • Wagner</span>
             </div>
