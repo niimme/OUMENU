@@ -410,6 +410,14 @@ function App() {
                   <span className="drawer-hours-badge">Lunch: 11am–2pm • Dinner: 4:30pm–8pm (7pm wknd)</span>
                   <div className="drawer-card-links">
                     <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#residential"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Breakfast ↗
+                    </a>
+                    <a
                       href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/residential-colleges-lunch-menu"
                       target="_blank"
                       rel="noopener noreferrer"
@@ -441,6 +449,14 @@ function App() {
                   <span className="drawer-hours-badge">Breakfast • Lunch: 11am–2:30pm • Dinner: 4:30pm–8pm (7pm wknd)</span>
                   <div className="drawer-card-links">
                     <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#couch-restaurants"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Breakfast ↗
+                    </a>
+                    <a
                       href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/couch-restaurants-lunch"
                       target="_blank"
                       rel="noopener noreferrer"
@@ -471,6 +487,14 @@ function App() {
                   <p>Headington Hall</p>
                   <span className="drawer-hours-badge">Breakfast: 7am–10:30am • Lunch: 11am–1:30pm • Dinner: 4:30pm–8pm</span>
                   <div className="drawer-card-links">
+                    <a
+                      href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/wagner-dining-hall-breakfast"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="drawer-meal-link"
+                    >
+                      Breakfast ↗
+                    </a>
                     <a
                       href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/wagner-dining-hall-lunch"
                       target="_blank"
