@@ -308,6 +308,30 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  text-decoration: none;
+  transition: all 120ms ease;
+}
+
+.drawer-info-card:hover {
+  background-color: var(--ou-crimson-tint);
+  border-color: var(--ou-crimson);
+}
+
+.drawer-info-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.drawer-info-card-arrow {
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: color 120ms ease;
+}
+
+.drawer-info-card:hover .drawer-info-card-arrow {
+  color: var(--ou-crimson);
 }
 
 .drawer-info-card strong {

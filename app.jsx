@@ -396,21 +396,45 @@ function App() {
             <div className="drawer-body">
               <div className="drawer-section">
                 <div className="drawer-section-title">Dining Hall Locations</div>
-                <div className="drawer-info-card">
-                  <strong>Residential Colleges</strong>
+                <a
+                  href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#residential"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="drawer-info-card"
+                >
+                  <div className="drawer-info-card-header">
+                    <strong>Residential Colleges</strong>
+                    <span className="drawer-info-card-arrow" aria-hidden="true">↗</span>
+                  </div>
                   <p>Headington &amp; Dunham Colleges</p>
                   <span className="drawer-hours-badge">Lunch: 11am–2pm • Dinner: 4:30pm–8pm (7pm wknd)</span>
-                </div>
-                <div className="drawer-info-card">
-                  <strong>Couch Restaurants</strong>
+                </a>
+                <a
+                  href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#couch-restaurants"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="drawer-info-card"
+                >
+                  <div className="drawer-info-card-header">
+                    <strong>Couch Restaurants</strong>
+                    <span className="drawer-info-card-arrow" aria-hidden="true">↗</span>
+                  </div>
                   <p>Couch Center (Tower Cafeteria)</p>
                   <span className="drawer-hours-badge">Breakfast • Lunch: 11am–2:30pm • Dinner: 4:30pm–8pm (7pm wknd)</span>
-                </div>
-                <div className="drawer-info-card">
-                  <strong>Wagner Dining Hall</strong>
+                </a>
+                <a
+                  href="https://www.ou.edu/housingandfood/dining/restaurants-and-catering/restaurants.html#wagner"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="drawer-info-card"
+                >
+                  <div className="drawer-info-card-header">
+                    <strong>Wagner Dining Hall</strong>
+                    <span className="drawer-info-card-arrow" aria-hidden="true">↗</span>
+                  </div>
                   <p>Headington Hall</p>
                   <span className="drawer-hours-badge">Breakfast: 7am–10:30am • Lunch: 11am–1:30pm • Dinner: 4:30pm–8pm</span>
-                </div>
+                </a>
               </div>
 
               <div className="drawer-section">
